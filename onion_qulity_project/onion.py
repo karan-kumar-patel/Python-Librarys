@@ -1,0 +1,15 @@
+print("===ONION QUALITY ASSESSMENT SYSTEM===")
+total=int(input("Enter total onion:"))
+good=int(input("Enter good onion:"))
+dameged=int(input("Enter dameged onion:"))
+rotten=int(input("Enter rotten onion:"))
+sprouted=int(input("Enter sprouted onion:"))
+undersized=int(input("Enter undersized onion:"))
+
+print("\n---- RESULT----")
+
+print("total:",total)
+print("good:",good)
+print("dameged:",dameged)
+print("sprouted:",sprouted)
+print("undersized",undersized)
