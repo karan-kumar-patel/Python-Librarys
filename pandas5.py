@@ -1,0 +1,22 @@
+import pandas as pd
+data={
+    "name":['A','B','C','D','E'],
+    "branch":['CSE','AIML','CSE','AIDS','AIML'],
+    "marks":[80,56,83,80,67]
+}
+df=pd.DataFrame(data)
+print(df)
+table=pd.pivot_table(
+df,
+values="marks",
+index="branch",
+aggfunc="mean"
+)
+print(table)
+table=pd.pivot_table(
+    df,
+    values="name",
+    index="branch",
+    aggfunc="count"
+)
+print(table)
