@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 import numpy as np
 arr=np.array([1,2,3,4,5]) 
 print(arr)
@@ -125,7 +125,6 @@ newarr=arr.astype(bool)
 print(newarr)
 print(newarr.dtype)
 
-=======
 import numpy as np
 arr=np.array([1,2,3,4,5]) 
 print(arr)
@@ -250,4 +249,4 @@ newarr=arr.astype(bool)
 print(newarr)
 print(newarr.dtype)
 
->>>>>>> 17dec92843de9c1013cc98930cb4dce7cdef9978
+
