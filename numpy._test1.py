@@ -41,7 +41,7 @@ print(avg_sales)
 cumsum=np.cumsum(sales_data[:,1:],axis=1)
 print(cumsum)
 #converting a data into a graf using matplolive
-plt.figure(figsize=(8,6))
+plt.figure(figsize=(8,6)) 
 plt.plot(np.mean(cumsum,axis=0))
 plt.title("average cumulative sales across all salse data")
 plt.xlabel("years")
