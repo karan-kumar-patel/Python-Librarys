@@ -9,13 +9,13 @@ py_list=[2,3,4]
 print("list multi:",py_list*2)
 np_array=np.array([2,3,4])#array list
 print("list multi:",np_array*2)
-"""import time 
-start=time.time()
-l=[i*2 for i in range(100000)]
-print("\n list operation time:",time.time())-start()
-start=time.time()
-np_array=np.array(10000)*2
-print("\n array operation",time.time())-start()"""
+# """import time 
+# start=time.time()
+# l=[i*2 for i in range(100000)]
+# print("\n list operation time:",time.time())-start()
+# start=time.time()
+# np_array=np.array(10000)*2
+# print("\n array operation",time.time())-start()"""
 zero=np.zeros((3,4))
 print("zeros array:\n",zero)
 ones=np.ones((2,3))
@@ -27,7 +27,7 @@ print("random array:\n",random)
 sequence=np.array(range(0,12,2))
 print("sequence array:\n",sequence)
 
-#tensor in numpy is tha multiple numer of matrix
+#tensor in numpy is tha multiple number of matrix
 """tensor=np.array([[[1,2,3],[4,5,6]],[[7,8],[9,10]]])
 print("tensor array:\n",tensor)"""
 #properties of numpy array
@@ -37,15 +37,14 @@ print("shape:",arr.shape)
 print("dimention:",arr.ndim)
 print("size:",arr.size)
 print("data type:",arr.dtype)
-print("shape:",arr.shape)
  #dispend array
-ar=np.arange(12)
+ar=np.arange(12)#arrange keyword is used o the count numbers(in ranges)
 print("original array:",ar)
-respend=ar.reshape((3,4))
+respend=ar.reshape((3,4))#reshape idsused for convert the oringinal arrays into dimention forms
 print("\n respend array",respend)
 
 #flattened array
-flattend=respend.flatten()
+flattend=respend.flatten()# dimention into flattent
 print("flattend:",flattend)
 
 #revel array
@@ -61,15 +60,18 @@ arr = np.array ([[3,1],(1,2),[2,3]])
 print ("sorted 2D array by column",np.sort(arr,axis=0))
 arr1 = np.array([1,2,3])
 arr2 = np.array([4,5,6])
+arr=np.array([1,2,3,4,5,6,7,8])
+condition=np.where(arr>5)
+print("condition:",condition)
 combined =np.concatenate((arr1,arr2))#concatenatio arrays ko add karta ha 
 print(combined)
 a = np.array([1,2,3])
 b =np.array([4,5,6])
 c = np.array([7,8,9])
-print("compatibility shapes",a.shape == b.shape)#np.where condition ye if else condition ki tarah work karti ha
+print("compatibility shapes:",a.shape == b.shape)#np.where condition ye if else condition ki tarah work karti ha
 arr = np.array([1,2,3,4,5])
-deleted = np.delete(arr,2)
-print("array after delation", deleted)
+deleted = np.delete(arr,2)#(arr,index)
+print("array after delation:", deleted)
 #slicing in numpy array
 #slicing for 1-d array
 ar=np.array([1,2,3,4,5,6,7,8,9,10])
