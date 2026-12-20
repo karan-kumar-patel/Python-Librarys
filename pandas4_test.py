@@ -39,7 +39,7 @@ res=df.resample('ME').sum()#month ke end se deta
 print(res)
 res=df.resample('MS').sum()#month ke start  se deta
 print(res)
-res=df.resample('A').sum()#month ke start  se deta
+res=df.resample('Agit').sum()#month ke start  se deta
 print(res)
 
 
