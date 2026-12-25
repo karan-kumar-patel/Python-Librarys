@@ -1,0 +1,33 @@
+#maatplotlib bars 
+import matplotlib.pyplot as plt
+import numpy as np
+x=np.array(['a','b','c','d'])
+y=np.array([3,8,1,10])
+plt.title("bar representation")
+plt.ylabel("values")
+plt.xlabel("charcter")
+plt.bar(x,y,color="hotpink")
+plt.show()
+x=np.array(['a','b','c','d'])
+y=np.array([3,8,1,10])
+plt.title("bar representation")
+plt.xlabel("values")
+plt.ylabel("charcter")
+plt.barh(x,y,color="green")
+plt.show()
+#width ke liye
+x=np.array(['a','b','c','d'])
+y=np.array([3,8,1,10])
+plt.title("bar representation special width")
+plt.ylabel("values")
+plt.xlabel("charcter")
+plt.bar(x,y,color="black",width=0.1)
+plt.show()
+#height ke liye
+x=np.array(['a','b','c','d'])
+y=np.array([3,8,1,10])
+plt.title("bar representation")
+plt.ylabel("values")
+plt.xlabel("charcter")
+plt.barh(x,y,color="yellow",height=0.5)
+plt.show()
